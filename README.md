@@ -4,7 +4,7 @@ A plain chat with a large language model inside a [Kwirth](https://kwirthmagnify
 conversation and the answers, like ChatGPT or Claude. Pick one of the LLMs your Kwirth already has, type
 your question and read the answer rendered as Markdown — code blocks, tables and lists included.
 
-![A conversation](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/chapete/docs/screenshots/chat.png)
+![A conversation](https://raw.githubusercontent.com/jfvilas/chapete/master/docs/screenshots/chat.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/chapete`)
@@ -71,15 +71,15 @@ configure them and does not let the channel start.
 
 The setup, with the LLM and the temperature:
 
-![Setup](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/chapete/docs/screenshots/setup.png)
+![Setup](https://raw.githubusercontent.com/jfvilas/chapete/master/docs/screenshots/setup.png)
 
 *Thinking...* while the model works:
 
-![Thinking](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/chapete/docs/screenshots/thinking.png)
+![Thinking](https://raw.githubusercontent.com/jfvilas/chapete/master/docs/screenshots/thinking.png)
 
 The channel's system prompt:
 
-![System prompt](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/chapete/docs/screenshots/system-prompt.png)
+![System prompt](https://raw.githubusercontent.com/jfvilas/chapete/master/docs/screenshots/system-prompt.png)
 
 ## Building
 
