@@ -7,7 +7,7 @@ your question and read the answer rendered as Markdown — code blocks, tables a
 ![A conversation](https://raw.githubusercontent.com/jfvilas/chapete/master/docs/screenshots/chat.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/chapete`)
+- Plugin source: https://github.com/jfvilas/chapete
 - npm: `@jfvilas/kwirth-plugin-chapete`
 
 ## What it is
